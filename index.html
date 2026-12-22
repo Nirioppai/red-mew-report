@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Red Mew condition report</title>
+<meta name="claude:search" content="Condition report for one ungraded Pokemon card, the red Mew R/RGB from 30th Celebration. Shows alignment lines drawn over 1200 dpi scans, border measurements, centering percentages, edge close-ups and all eight corners. The viewer can switch the front between the white and green printed frames. Lists the method, GitHub links and sources. A pre-grade check, not a PSA grade.">
+<meta property="og:title" content="Red Mew R/RGB condition report"><meta property="og:description" content="Ungraded. Alignment lines, border measurements, corner close-ups, method and sources."><meta property="og:type" content="website"><meta property="og:url" content="https://nirioppai.github.io/red-mew-report/"><meta property="og:image" content="https://nirioppai.github.io/red-mew-report/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1130);--ink:light-dark(#1d1235,#f6f1ff);--soft:light-dark(#efeaf9,#2a1c48);--red:#b1211d;--vio:#43349a;--yel:#ffd600;--blu:#00c8ff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,"Segoe UI",sans-serif;overflow-x:clip}
+section,header{padding:clamp(28px,4vw,60px) max(5vw,16px,calc(50vw - 600px))}
+header{background:var(--red);color:#fff}
+.two{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 16px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.12;margin:0 0 12px;font-weight:800;text-wrap:balance}
+p{margin:0 0 14px;max-width:62ch}img,svg{max-width:100%;display:block}
+.big{font-size:20px;font-weight:600;line-height:1.4}
+svg{width:100%;height:auto;background:#fff;border-radius:10px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 12px}
+button{font:600 16px Lexend,"Segoe UI",sans-serif;min-height:44px;padding:8px 16px;border:2px solid #fff;border-radius:8px;background:transparent;color:#fff;cursor:pointer}
+button[aria-pressed=true]{background:var(--yel);border-color:var(--yel);color:#1d1235}button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.vio{background:var(--vio);color:#fff}.soft{background:var(--soft)}
+.row{margin:0 0 18px}.row b{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.bar{position:relative;height:18px;background:#ffffff33;border-radius:4px;margin-top:6px}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--yel);border-radius:4px;min-width:4px}.bar i.over{background:#ff8f85}
+.bar u{position:absolute;top:-5px;bottom:-5px;width:3px;background:#fff}
+.sm{font-size:14px}figure{margin:0}figcaption{font-weight:600;margin:0 0 8px}img{border-radius:8px;width:100%}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:8px}
+li{margin-bottom:10px;max-width:66ch}ul{padding-left:20px;margin:0}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+a{color:inherit;overflow-wrap:anywhere}.src{display:grid;gap:18px clamp(24px,4vw,56px);grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px}.src p{margin:0}.src b{display:block}h3{font-size:20px;margin:28px 0 0}.fl{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:20px;align-items:center;margin-bottom:24px}
+@media(max-width:760px){.src,.fl{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header class="two"><div>
+<h1>Red Mew R/RGB: a PSA 10 candidate, with the lines to check it</h1>
+<p class="big">Eight sharp corners, no chipped edges, and a back centered 50/50. The front is 48/52 left to right and 44/56 top to bottom.</p>
+<p>Pokémon 30th Celebration, English, ungraded. The seller made this report with Claude, an AI assistant, from 1200 dpi scans. The seller wants a good price, so check the numbers yourself. This is not a PSA grade, and PSA has not seen the card.</p>
+<div class="pick" role="group" aria-label="Lines on the front"><button id="w" aria-pressed="true">White frame</button><button id="g" aria-pressed="false">Green frame</button><button id="o" aria-pressed="false">No lines</button></div>
+<p id="say" aria-live="polite"></p><p><a href="red_mew_report.pdf">Open the PDF version</a></p>
+</div><svg id="front" role="img" aria-label="Front of the card with alignment lines"></svg></header>
+<section class="vio two"><svg id="back" role="img" aria-label="Back of the card with alignment lines"></svg><div>
+<h2>How close each side is to the PSA 10 limit</h2>
+<p>Each bar shows how far off center the card is. Shorter is better. The white mark is the approximate PSA 10 limit: <a href="https://www.gamestop.com/psa">55/45 on the front and 75/25 on the back</a>.</p>
+<div id="bars"></div>
+<p class="sm">Two separate scans of the front agreed within about 2 points, so 44/56 is too close to the limit to call either way.</p></div></section>
+<section><h2>Zoomed in, the lines sit on the real edges</h2><p>Outer line: where the card ends. Inner line: where the printed frame starts.</p>
+<div class="two" style="align-items:start"><figure><figcaption>Front, to the white frame</figcaption><img src="front_zoom.jpg" alt="Close-ups of the four front borders with lines"></figure><figure><figcaption>Back</figcaption><img src="back_zoom.jpg" alt="Close-ups of the four back borders with lines"></figure></div></section>
+<section class="soft"><h2>All eight corners are sharp</h2><div class="fl"><img src="flecks.jpg" alt="Back bottom-right corner enlarged, light flecks along the edge"><p>One thing to look at: the back's bottom-right corner has a few tiny light flecks along the cut edge, about 1.5 mm long and 0.2 mm deep. They may be dust or very slight whitening. This is that corner, enlarged.</p></div>
+<div class="two" style="align-items:start"><figure><figcaption>Front</figcaption><img src="front_corners.jpg" alt="Four front corners enlarged"></figure><figure><figcaption>Back</figcaption><img src="back_corners.jpg" alt="Four back corners enlarged"></figure></div></section>
+<section><h2>The pale dot is on the scanner, not the card</h2><p>The dot at the front's lower left is missing from an earlier scan of the same corner. In the back scan, the dirt shows at the same place on the glass, outside the card.</p>
+<img src="dirt_proof.jpg" alt="Three close-ups: clean corner, corner with dot, dirt on the glass beside the back of the card"><div class="three sm"><span>Earlier front scan: no dot</span><span>This front scan: dot</span><span>Back scan: dirt beside the card</span></div></section>
+<section class="vio"><h2>What these scans can't prove</h2><ul>
+<li><b>Front surface.</b> A flat scan can hide fine scratches, dents and print lines. Ask for a video of the card tilted under a light.</li>
+<li><b>Which frame PSA would use.</b> The green frame is printed offset from the white one. It looks like part of the RGB design, but that was not checked against another copy. By the green frame, the front is about 63/37 left to right.</li>
+<li><b>The final grade.</b> Only PSA decides that. A 9 is also a realistic result: of 991 red Mews PSA has graded, 478 (48%) got a 10 and 454 (46%) got a 9, as of the week of December 21, 2026.</li>
+<li><b>The "Nirioppai" watermark</b> was added to the images so they can't be reused in fake listings. It is not on the card. The close-ups are not watermarked.</li>
+<li><b>Small hairs and specks</b> look like dust, but that is a judgement by eye. The card was scanned inside a sleeve.</li></ul></section>
+<section><h2>How it was measured</h2><ul><li>The card was scanned in a clear sleeve, front and back, at 1200 dpi.</li><li>A script found the four card edges, straightened the scan, and measured each border at up to 19 places per side. The straightened card came out at 62.8 x 87.9 mm. A standard card is about 63 x 88 mm.</li><li>An earlier, lower-resolution front scan gave 50/50 left to right and 43/57 top to bottom. This one gave 48/52 and 44/56.</li><li>The green frame is faint on the left side, so its 63/37 figure is the least certain number here.</li><li>Corners, edges and dust were judged by eye from enlarged scans. No grading software scored this card.</li><li>The scripts are <a href="https://github.com/Nirioppai/red-mew-report/tree/main/method">on GitHub</a>. The original scans are available from the seller, so anyone can repeat the measurement.</li></ul><h3>Software used for the measurement</h3><div class="src"><p><b>OpenCV 5.1.0</b>Finds the edges and straightens the scan.<br><a href="https://github.com/opencv/opencv">github.com/opencv/opencv</a></p><p><b>NumPy 2.5.5</b>Does the border calculations.<br><a href="https://github.com/numpy/numpy">github.com/numpy/numpy</a></p><p><b>Pillow 13.0.0</b>Draws the lines on the images.<br><a href="https://github.com/python-pillow/Pillow">github.com/python-pillow/Pillow</a></p></div><h3>Grading tools on GitHub that were looked at, not used</h3><div class="src"><p><b>Viridian</b>Installed but never run on this card. Its own notes say corner and edge scores from one photo are unreliable. It also gives a 10 up to 60/40, which is looser than the limit used here.<br><a href="https://github.com/dylan7077/viridian">github.com/dylan7077/viridian</a></p><p><b>psa_pokemon_cards</b>AI grader. The trained models are not included, so it cannot grade a card as downloaded.<br><a href="https://github.com/crimsonthinker/psa_pokemon_cards">github.com/crimsonthinker/psa_pokemon_cards</a></p><p><b>MintPick</b>Free web tool that measures centering from a photo. Use it for a second opinion.<br><a href="https://github.com/guangyucoder/mintpick">github.com/guangyucoder/mintpick</a></p></div></section><section class="soft"><h2>Sources, including where they disagree</h2><div class="src"><p><b>PSA 10 and PSA 9 definitions, GameStop copy</b>PSA 10: about 55/45 front, 75/25 back. PSA 9: about 60/40 front, 90/10 back. It adds that graders may allow a small variance.<br><a href="https://www.gamestop.com/psa">www.gamestop.com/psa</a></p><p><b>PSA grading standards</b>The official page. It blocked our automated check, so please confirm the limits there yourself.<br><a href="https://www.psacard.com/gradingstandards">www.psacard.com/gradingstandards</a></p><p><b>Cardlines, February 2025</b>Covers the change in PSA wording. One PSA quote there allows 55/45 to 60/40 on the front, which is looser than the limit used here.<br><a href="https://cardlines.com/psa-centering-standards-change/">cardlines.com/psa-centering-standards-change/</a></p><p><b>Elite Fourum discussion, January 2025</b>Collectors discussing the same change. Forum posts, not an official source.<br><a href="https://www.elitefourum.com/t/psa-grading-standard-updated/52609">www.elitefourum.com/t/psa-grading-standard-updated/52609</a></p><p><b>GradeValue</b>How many red Mews PSA has graded, and the grades they got.<br><a href="https://gradevalue.com/market/cards/pokemon/30th-celebration/mew-r">gradevalue.com/market/cards/pokemon/30th-celebration/mew-r</a></p><p><b>TCGdex card data</b>Confirms the card: Mew R, 30th Celebration, RGB Rare, illustrated by YOSHIROTTEN.<br><a href="https://api.tcgdex.net/v2/en/cards/30th-R">api.tcgdex.net/v2/en/cards/30th-R</a></p></div></section>
+<script>{
+const M={front:{w:2969,h:4151,white:[114.7,124.1,97.5,125.2],green:[151,90.5,106.1,113.1]},back:{w:2971,h:4152,frame:[150.4,151.5,161.6,161.7]}};
+const mm=v=>(v/47.244).toFixed(2)+' mm';
+function draw(id,key){const m=M[id],X=600,T=330,W=m.w+2*X,H=m.h+2*T,s=document.getElementById(id);s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+let h=`<image href="${id}_plain.jpg" x="${X-40}" y="${T-40}" width="${m.w+80}" height="${m.h+80}"/>`;
+if(key){const [l,r,t,b]=m[key],x0=X,x1=X+m.w,y0=T,y1=T+m.h,L=x0+l,R=x1-r,A=y0+t,B=y1-b,cx=(x0+x1)/2,cy=(y0+y1)/2,p=(a,c)=>Math.round(100*a/(a+c));
+const rc=(x,y,w,q,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${q}" fill="${f}" opacity=".45"/>`;
+h+=rc(x0,A,l,B-A,'#ffd600')+rc(R,A,r,B-A,'#ffd600')+rc(L,y0,R-L,t,'#00c8ff')+rc(L,B,R-L,b,'#00c8ff');
+const ln=(a,c,d,e,f)=>`<path d="M${a} ${c}L${d} ${e}" stroke="#1d1235" stroke-width="18"/><path d="M${a} ${c}L${d} ${e}" stroke="${f}" stroke-width="9"/>`;
+for(const x of[x0,L,R,x1])h+=ln(x,y0-150,x,y1+150,'#ffd600');for(const y of[y0,A,B,y1])h+=ln(x0-120,y,x1+120,y,'#00c8ff');
+h+=`<path d="M${cx} ${y0}V${y1}M${x0} ${cy}H${x1}" stroke="#fff" stroke-width="9" stroke-dasharray="46 46"/><circle cx="${(L+R)/2}" cy="${(A+B)/2}" r="32" fill="#ffd600" stroke="#1d1235" stroke-width="12"/>`;
+const tx=(x,y,a,c)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Lexend,Segoe UI,sans-serif" fill="#1d1235"><tspan font-size="170" font-weight="800">${a}%</tspan><tspan x="${x}" dy="110" font-size="92">${c}</tspan></text>`;
+const tt=(y,a,c)=>`<text x="${cx}" y="${y}" text-anchor="middle" font-family="Lexend,Segoe UI,sans-serif" fill="#1d1235" font-size="150" font-weight="800">${a}% <tspan font-size="92" font-weight="400">${c}</tspan></text>`;
+h+=tx(X/2-60,cy,p(l,r),mm(l))+tx(W-X/2+60,cy,100-p(l,r),mm(r))+tt(T-185,p(t,b),mm(t))+tt(H-55,100-p(t,b),mm(b))}
+s.innerHTML=h}
+const say={white:'White frame: 48/52 left to right, 44/56 top to bottom. The dot marks the middle of the frame; the dashed lines cross at the middle of the card.',green:'Green frame: about 63/37 left to right, 48/52 top to bottom. It is printed to the right of the white frame.','':'The scan with nothing drawn on it. Judge it by eye.'};
+const B={w:'white',g:'green',o:''};
+function pick(i){for(const k in B)document.getElementById(k).setAttribute('aria-pressed',k===i);draw('front',B[i]);document.getElementById('say').textContent=say[B[i]]}
+for(const k in B)document.getElementById(k).addEventListener('click',()=>pick(k));
+pick('w');draw('back','frame');
+const rows=[['Back, left to right','50/50',50.2,75],['Back, top to bottom','50/50',50,75],['Front, left to right (white)','48/52',52,55],['Front, top to bottom (white)','44/56',56.2,55],['Front, left to right (green)','63/37',62.5,55],['Front, top to bottom (green)','48/52',51.6,55]];
+document.getElementById('bars').innerHTML=rows.map(([a,b,v,l])=>`<div class="row"><b><span>${a}</span><span>${b}</span></b><div class="bar"><i class="${v>l?'over':''}" style="width:${(v-50)*4}%"></i><u style="left:calc(${(l-50)*4}% - ${l>74?3:0}px)"></u></div></div>`).join('')
+}</script></body></html>
